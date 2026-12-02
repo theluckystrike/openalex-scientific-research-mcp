@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/openalex-scientific-research-mcp",
   "title": "OpenAlex Scientific Research & Citations MCP",
   "description": "Search 250M+ scholarly papers, authors, institutions, citation trends, and funders via OpenAlex.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/openalex-scientific-research-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://mcpstamp.com/free-servers/openalex-scientific-research-mcp/",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/openalex-scientific-research-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
